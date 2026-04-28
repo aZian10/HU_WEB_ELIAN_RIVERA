@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shattered Riffs | Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/style.css" />
+  </head>
+  <body class="rock-page">
+    <header class="rock-header">
+      <div class="brand">Shattered Riffs</div>
+      <button
+        id="menu-btn"
+        class="menu-btn"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav id="main-nav" class="rock-nav">
+        <a href="#hero">Events</a>
+        <a href="#about">About</a>
+        <a href="#multimedia">Media</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="rock-main">
+      <section id="hero" class="hero">
+        <article>
+          <h1>Rock The Night - Upcoming Tour</h1>
+          <p>
+            Experience a powerful live show with intense riffs, energy and pure
+            adrenaline.
+          </p>
+          <a class="cta" href="#events">View All Events</a>
+        </article>
+      </section>
+
+      <section id="events" class="panel events">
+        <h2>Upcoming Events</h2>
+        <table class="events-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>City</th>
+              <th>Venue</th>
+              <th>Tickets</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>15 MAY</td>
+              <td>Madrid</td>
+              <td>Sala El Sol</td>
+              <td><button>BUY NOW</button></td>
+            </tr>
+            <tr>
+              <td>18 MAY</td>
+              <td>Bogota</td>
+              <td>Royal Center</td>
+              <td><button>BUY NOW</button></td>
+            </tr>
+            <tr>
+              <td>22 MAY</td>
+              <td>San Jose</td>
+              <td>Music Hall</td>
+              <td><button>BUY NOW</button></td>
+            </tr>
+            <tr>
+              <td>27 MAY</td>
+              <td>Medellin</td>
+              <td>Teatro X</td>
+              <td><button>BUY NOW</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="about" class="panel about">
+        <article class="about-photo">
+          <img src="public/img/about.webp" alt="Banda de rock en escenario" />
+        </article>
+        <article class="about-info">
+          <h2>About the Band</h2>
+          <p>
+            Shattered Riffs combines modern hard rock with classic influences,
+            delivering a strong identity and an unforgettable stage performance.
+          </p>
+          <h3>Our Values</h3>
+          <ul>
+            <li>Authentic sound</li>
+            <li>High stage energy</li>
+            <li>Fan connection</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="multimedia" class="panel multimedia">
+        <h2>Multimedia</h2>
+        <div class="media-grid">
+          <img src="public/img/media-1.webp" alt="Concierto 1" />
+          <img src="public/img/media-2.webp" alt="Concierto 2" />
+          <img src="public/img/media-3.webp" alt="Concierto 3" />
+          <img src="public/img/media-4.webp" alt="Concierto 4" />
+          <img src="public/img/media-5.webp" alt="Concierto 5" />
+          <div class="video-box">▶</div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="rock-footer">
+      <div>
+        <h4>Footer</h4>
+        <p>Instagram</p>
+        <p>YouTube</p>
+        <p>Spotify</p>
+      </div>
+      <div>
+        <h4>Band Info</h4>
+        <p>Available now</p>
+        <p>Single: Night Engine</p>
+        <p>New Tour 2026</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mainNav = document.getElementById("main-nav");
+      if (menuBtn && mainNav) {
+        menuBtn.addEventListener("click", () => {
+          const isOpen = mainNav.classList.toggle("open");
+          menuBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+      }
+    </script>
+  </body>
+</html>

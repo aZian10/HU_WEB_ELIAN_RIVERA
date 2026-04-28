@@ -1,0 +1,18 @@
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 12px;
+}
+
+.panel h2 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.7rem;
+  margin-bottom: 8px;
+}
+
+.about-photo,
+.about-info {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}

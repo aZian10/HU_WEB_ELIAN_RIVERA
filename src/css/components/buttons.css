@@ -1,0 +1,27 @@
+.menu-btn {
+  display: none;
+  border: 1px solid var(--line);
+  background: #1c1e24;
+  color: var(--text);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.cta {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 8px 14px;
+}
+
+.events-table button {
+  border: 0;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.72rem;
+  padding: 6px 9px;
+}

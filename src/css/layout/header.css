@@ -1,0 +1,67 @@
+.rock-header,
+.rock-main,
+.rock-footer {
+  width: min(100%, 920px);
+  margin-inline: auto;
+}
+
+.rock-header {
+  margin-top: 14px;
+  background: #101217;
+  border: 1px solid var(--line);
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.brand {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.05em;
+}
+
+.rock-nav {
+  display: flex;
+  gap: 16px;
+}
+
+.rock-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.rock-nav a:hover {
+  color: var(--accent-soft);
+}
+
+.rock-main {
+  padding: 0 10px 12px;
+}
+
+.rock-footer {
+  border: 1px solid var(--line);
+  background: #101217;
+  border-radius: 0 0 8px 8px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.rock-footer h4 {
+  font-family: "Bebas Neue", sans-serif;
+  margin-bottom: 4px;
+}
+
+.rock-footer p {
+  font-size: 0.83rem;
+  color: var(--muted);
+}
